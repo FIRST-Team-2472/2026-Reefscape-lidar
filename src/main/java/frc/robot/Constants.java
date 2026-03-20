@@ -245,7 +245,7 @@ public final class Constants {
     public final class LEDConstants {
         public static int kBackLEDStripLEDCount = 20; // I forgot
         public static int kElevatorLEDStripLEDCount = 9; // I forgot
-        public static int kLEDPWMPort = 1;
+        public static int kLEDPWMPort = 8;
         public static Distance kLEDSpacing = Meters.of(1.0 / 6); // 6 per meter 
         public static LinearVelocity kRainbowScrollSpeed = MetersPerSecond.of(3);
     }   

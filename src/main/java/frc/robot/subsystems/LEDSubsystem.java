@@ -56,6 +56,9 @@ public class LEDSubsystem extends SubsystemBase {
             LEDPattern countdownMask = LEDPattern.progressMaskLayer(() -> DriverStation.getMatchTime() / 15);
             pattern = pattern.mask(countdownMask);
         }
+
+        Color purple = new Color(128, 128, 0);
+        pattern = LEDPattern.solid(purple);
         
         // Apply the LED pattern to the data buffer
         pattern.applyTo(LEDBuffer);
